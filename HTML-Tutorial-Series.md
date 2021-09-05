@@ -15,7 +15,7 @@ Now, you can navigate back to your Windows Explorer, and right-click on your new
 ## Live Server Extension for VS Code
 ---
 
-## Structure of an HTML document
+# Structure of an HTML document
 Here is an example HTML document:
 ```html
 <!DOCTYPE html>
@@ -37,4 +37,5 @@ At the very top of the HTML Document, you can see the following line: `<!DOCTYPE
 ## Head tag
 The head tag contains information about the page that isn't a part of the actual structure of the page. In our example code, the title of our webpage is given. You would see this title in the tab that your page is opened in. The head can also contain other information, such as the character set used on the page, links to other files, styling of the page etc.
 ## Body tag
-The body contains the actual elements that will be visible to users, such as text, buttons and images.
+The body contains the actual elements that will be visible to users, such as text, buttons and images. In the example, the body contains two elements: a "h1" element which stands for "Header 1" and portrays large text, and a "p" element which stands for "Paragraph" and portrays a regular block of text.
+# Text Elements
